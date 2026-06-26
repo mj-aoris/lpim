@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local notes / scratch
+scratch/
+.local/
+*.local.md
+
+# OS junk
+Thumbs.db
+ehthumbs.db
